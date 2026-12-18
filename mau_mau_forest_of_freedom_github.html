@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Forest of Freedom — Mau Mau and Kenya's Road to Independence</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#050906;color:#f3ead7;font-family:Georgia,serif}#stage{height:100vh;min-height:540px;position:relative;overflow:hidden;background:#101b12}
+.scene{position:absolute;inset:0;opacity:0;transition:opacity 1.4s;background:linear-gradient(#172b31,#5d654e 55%,#10180d)}.scene.on{opacity:1}
+.mountain{position:absolute;bottom:23%;left:15%;width:0;height:0;border-left:34vw solid transparent;border-right:34vw solid transparent;border-bottom:57vh solid #26372c;filter:drop-shadow(0 5px 12px #000)}.snow{position:absolute;top:4vh;left:-9vw;border-left:9vw solid transparent;border-right:9vw solid transparent;border-bottom:15vh solid #c5cbbb;opacity:.75}
+.ridge{position:absolute;bottom:10%;width:110%;height:38%;left:-5%;background:#101b12;clip-path:polygon(0 45%,15% 20%,29% 53%,43% 12%,58% 48%,73% 24%,89% 40%,100% 12%,100% 100%,0 100%)}
+.tree{position:absolute;bottom:5%;width:0;height:0;border-left:8vw solid transparent;border-right:8vw solid transparent;border-bottom:28vh solid #0a2113;filter:drop-shadow(0 8px 4px #030604)}.tree:after{content:"";position:absolute;left:-5vw;top:10vh;border-left:5vw solid transparent;border-right:5vw solid transparent;border-bottom:19vh solid #12301b}
+.people{position:absolute;bottom:11%;left:0;right:0;height:48%;display:flex;justify-content:center;align-items:flex-end;gap:clamp(7px,2.8vw,36px)}
+.person{position:relative;width:clamp(36px,5.8vw,72px);height:clamp(125px,26vh,225px);animation:move 3s ease-in-out infinite;transform-origin:bottom}.person:nth-child(even){animation-delay:-1s}
+.head{position:absolute;top:0;left:28%;width:44%;height:19%;border-radius:45%;background:linear-gradient(90deg,#30190f,#75442a,#3b2116)}
+.body{position:absolute;top:17%;left:10%;width:80%;height:51%;background:linear-gradient(90deg,#28271d,#56452c,#242117);clip-path:polygon(22% 0,78% 0,100% 100%,0 100%)}.legs{position:absolute;bottom:0;left:28%;width:18%;height:35%;background:#171a12;box-shadow:21px 0 #171a12}
+.arm{position:absolute;top:24%;left:0;width:20%;height:33%;background:#5b3522;border-radius:20px;transform:rotate(25deg)}.arm.r{left:79%;transform:rotate(-25deg)}
+.spear{position:absolute;right:-28%;top:3%;height:88%;width:3px;background:#8a6b42;transform:rotate(-12deg)}.spear:after{content:"";position:absolute;top:-9px;left:-3px;border-left:4px solid transparent;border-right:4px solid transparent;border-bottom:12px solid #b6b8a6}
+.fire{position:absolute;bottom:12%;left:45%;width:10%;height:12%;background:radial-gradient(ellipse,#ffe38a,#ee6c20 35%,#69250d 60%,transparent 72%);animation:flicker .6s infinite alternate}
+.flagpole{position:absolute;right:22%;bottom:12%;height:50%;width:4px;background:#c3bca8}.flag{position:absolute;right:22%;bottom:49%;width:22%;height:14%;background:linear-gradient(#1b3b27 0 33%,#ddd0b4 33% 66%,#8c2823 66%);clip-path:polygon(0 0,100% 0,88% 100%,0 100%)}
+#cover{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:25px;background:#03070488}#cover h1{font-size:clamp(32px,7vw,75px);color:#e9cc8c;margin:0;text-shadow:0 4px 20px #000}#cover p{font:clamp(14px,2vw,20px)/1.6 Arial;max-width:700px}
+#text{position:absolute;bottom:0;left:0;right:0;padding:30px 5vw 95px;background:linear-gradient(transparent,#030604ed 28%);min-height:180px}#chapter{font:12px Arial;letter-spacing:.18em;text-transform:uppercase;color:#e8bd67;margin-bottom:10px}#line{font-size:clamp(19px,3vw,33px);line-height:1.3;text-shadow:0 2px 8px #000}#translation{font:15px/1.5 Arial;color:#d7cbb4;margin-top:8px}
+#controls{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;align-items:center}button{background:#14251a;color:#f3ead7;border:1px solid #ad9560;border-radius:5px;padding:10px;cursor:pointer}button:hover{background:#2b3d2c}#progress{height:5px;flex:1;background:#5d5b49;border-radius:4px;overflow:hidden}#bar{height:100%;width:0;background:#e8bd67}#clock{font:12px Arial;min-width:78px;text-align:right}#disclaimer{position:absolute;top:56px;left:12px;font:11px Arial;background:#0008;padding:8px;max-width:380px;color:#ddd0b4}
+@keyframes move{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-3px) rotate(1deg)}}@keyframes flicker{to{transform:scale(1.18);opacity:.8}}
+@media(max-width:600px){#disclaimer{max-width:230px}#text{padding:25px 18px 90px}.people{gap:5px}}
+</style></head>
+<body><main id="stage">
+<div class="scene on" id="sc0"><div class="mountain"><div class="snow"></div></div><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:3%"></div><div id="cover"><h1>FOREST OF FREEDOM</h1><p>Kenya’s Mau Mau uprising and the long struggle for independence<br>Historical animated dramatization • English, Kiswahili & Kikuyu phrases</p><p>Press <b>Play story</b> to begin</p></div></div>
+<div class="scene" id="sc1"><div class="mountain"></div><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:0"></div><div class="people" id="village"></div></div>
+<div class="scene" id="sc2"><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:0"></div><div class="fire"></div><div class="people" id="oath"></div></div>
+<div class="scene" id="sc3"><div class="mountain"></div><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:0"></div><div class="people" id="camp"></div></div>
+<div class="scene" id="sc4"><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:0"></div><div class="people" id="action"></div></div>
+<div class="scene" id="sc5"><div class="mountain"></div><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:0"></div><div class="people" id="leaders"></div></div>
+<div class="scene" id="sc6"><div class="ridge"></div><div class="tree" style="left:0"></div><div class="tree" style="right:0"></div><div class="flagpole"></div><div class="flag"></div><div class="people" id="independence"></div></div>
+<div id="text"><div id="chapter">Historical opening</div><div id="line">The forest remembers.</div><div id="translation"></div></div>
+<div id="controls"><button id="play">▶ Play story</button><button id="sound">🔊 Narration</button><button id="restart">↺ Restart</button><div id="progress"><div id="bar"></div></div><div id="clock">00:00 / 04:00</div></div>
+<div id="disclaimer">Dramatized historical storytelling; figures are stylized, not exact 3D likenesses or archival footage. Spoken Kikuyu lines are limited and checked translations are noted. Browser speech voice varies by device.</div>
+</main>
+<script>
+function makePeople(id,n=7,weapon=false){let root=document.getElementById(id);for(let i=0;i<n;i++){let p=document.createElement('div');p.className='person';p.innerHTML='<div class="head"></div><div class="body"></div><div class="arm"></div><div class="arm r"></div><div class="legs"></div>'+(weapon?'<div class="spear"></div>':'');root.appendChild(p)}}
+makePeople('village',8,false);makePeople('oath',7,true);makePeople('camp',8,true);makePeople('action',9,true);makePeople('leaders',6,true);makePeople('independence',8,false);
+const scenes=[
+{t:0,d:23,s:0,c:'Prologue • Kenya under colonial rule',l:'In the shadow of Mount Kenya, land, freedom and dignity were at stake.',x:'The uprising grew from grievances over land dispossession, racial inequality, forced labour and colonial rule.'},
+{t:23,d:30,s:1,c:'Villages and the forest frontier',l:'“Tũrĩ hamwe.” — “We are together.”',x:'A dramatized Kikuyu phrase. Many families faced divided loyalties, pressure and danger; no community acted as one single group.'},
+{t:53,d:32,s:2,c:'Oaths • secrecy • commitment',l:'Around a guarded fire, people pledged loyalty and resistance. “Uhoro na wiathi!”',x:'Kikuyu: “Freedom and self-rule!” Oaths were central to Mau Mau commitment, but ceremonies varied; this scene does not reproduce a secret oath ritual.'},
+{t:85,d:32,s:3,c:'Forest camps • planning and signals',l:'Messengers carried news through the forest. Leaders discussed food, shelter, routes and trust.',x:'The fighters used secrecy, local networks and knowledge of terrain. Exact passwords and operational codes are not presented as verified fact.'},
+{t:117,d:38,s:4,c:'Resistance • arrows, spears and rifles',l:'At night, the forest stirred: arrows flew, spears rose, and armed patrols clashed.',x:'Mau Mau fighters used varied weapons, including homemade arms, spears, bows and some firearms. The colonial forces had far greater military resources.'},
+{t:155,d:35,s:5,c:'Dedan Kimathi • forest leadership',l:'Kimathi became a symbol of resistance. Other commanders and fighters carried the struggle across the highlands.',x:'Leaders included Dedan Kimathi, General China (Warũhiũ Itote), Stanley Mathenge and Field Marshal Muthoni wa Kirima. Nicknames and titles are included where widely documented.'},
+{t:190,d:35,s:6,c:'The long road to independence',l:'The flag changed—but not through one Mau Mau victory in a single battle. Kenya’s freedom came through years of resistance, politics, sacrifice and negotiation.',x:'Britain defeated the insurgency militarily, while the uprising profoundly shaped the independence struggle. Kenya became independent on 12 December 1963.'},
+{t:225,d:15,s:6,c:'A remembrance • voices of freedom',l:'“Uhuru! Uhuru!” — Freedom! A people’s memory lives beyond the forest.',x:'Original chant for this animation, not a historical recording or a quotation from a specific Mau Mau song.'}
+];
+let started=false,paused=true,voice=true,startAt=0,elapsed=0,frame=0,timer=null;
+const play=document.getElementById('play'),sound=document.getElementById('sound');
+function show(sec){let sc=scenes.findIndex(a=>sec>=a.t&&sec<a.t+a.d);if(sc<0)sc=scenes.length-1;let a=scenes[sc];document.querySelectorAll('.scene').forEach((e,i)=>e.classList.toggle('on',i===a.s));document.getElementById('chapter').textContent=a.c;document.getElementById('line').textContent=a.l;document.getElementById('translation').textContent=a.x;document.getElementById('bar').style.width=(sec/240*100)+'%';document.getElementById('clock').textContent=fmt(sec)+' / 04:00';if(sc!==frame&&voice&&started){frame=sc;speak(a.l+' '+a.x)}}
+function fmt(s){s=Math.max(0,Math.floor(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function speak(txt){if(!('speechSynthesis'in window))return;speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(txt);u.lang='en-GB';u.rate=.88;u.pitch=.85;speechSynthesis.speak(u)}
+function tick(){if(!paused){elapsed=(Date.now()-startAt)/1000;show(elapsed);if(elapsed>=240){paused=true;play.textContent='▶ Replay story';}}}
+play.onclick=()=>{if(!started||elapsed>=240){started=true;elapsed=0;frame=-1;startAt=Date.now();paused=false;play.textContent='Ⅱ Pause';show(0)}else if(paused){startAt=Date.now()-elapsed*1000;paused=false;play.textContent='Ⅱ Pause'}else{paused=true;play.textContent='▶ Continue';speechSynthesis?.cancel()}};
+sound.onclick=()=>{voice=!voice;sound.textContent=voice?'🔊 Narration':'🔇 Narration';if(!voice&&'speechSynthesis'in window)speechSynthesis.cancel()};
+document.getElementById('restart').onclick=()=>{elapsed=0;started=true;paused=true;frame=-1;show(0);play.textContent='▶ Play story';speechSynthesis?.cancel()};
+setInterval(tick,250);
+</script></body></html>
